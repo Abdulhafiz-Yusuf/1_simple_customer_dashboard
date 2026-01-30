@@ -1,0 +1,22 @@
+services:  
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    hostname: postgres
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "5432:5432"        
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  # adminer:
+  #   image: adminer
+  #   container_name: adminer_ui
+  #   ports:
+  #     - "8080:8080"
+  #   depends_on:
+  #     - postgres
+volumes:
+  postgres_data:

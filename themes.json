@@ -1,0 +1,170 @@
+{
+  "name": "Jaiz Bank Theme",
+  "dataColors": [
+    "#1E3A5F",
+    "#D4AF37",
+    "#7A7D80",
+    "#2F77C5",
+    "#9C8323",
+    "#A1A6AA",
+    "#4C89D7",
+    "#E0C566",
+    "#57606A",
+    "#8FB7E8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E3A5F",
+  "tableAccent": "#1E3A5F",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "color": { "solid": { "color": "#1E3A5F" } },
+            "bold": true
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#3A3A3A" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "color": { "solid": { "color": "#D9D9D9" } },
+            "show": false
+          }
+        ]
+      }
+    },
+
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F7F7F7" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E6E6E6" } }
+          }
+        ]
+      }
+    },
+
+    "card": {
+      "*": {
+        "title": [
+          {
+            "fontSize": 12,
+            "color": { "solid": { "color": "#1E3A5F" } },
+            "bold": true
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1E3A5F" } },
+            "fontSize": 24,
+            "bold": true
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    },
+
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": true,
+            "gridVerticalColor": { "solid": { "color": "#E6E6E6" } },
+            "gridVerticalWeight": 1
+          }
+        ],
+        "columnHeaders": [
+          {
+            "color": { "solid": { "color": "#1E3A5F" } },
+            "backColor": { "solid": { "color": "#F0F4F8" } },
+            "bold": true,
+            "outlineColor": { "solid": { "color": "#E6E6E6" } }
+          }
+        ],
+        "values": [
+          {
+            "color": { "solid": { "color": "#3A3A3A" } },
+            "backColorAlternate": { "solid": { "color": "#FAFAFA" } }
+          }
+        ]
+      }
+    },
+
+    "barChart": {
+      "*": {
+        "dataLabels": [
+          {
+            "color": { "solid": { "color": "#3A3A3A" } },
+            "fontSize": 11
+          }
+        ],
+        "legend": [
+          {
+            "titleText": "#1E3A5F",
+            "color": { "solid": { "color": "#3A3A3A" } }
+          }
+        ]
+      }
+    },
+
+    "columnChart": {
+      "*": {
+        "dataLabels": [
+          {
+            "color": { "solid": { "color": "#3A3A3A" } },
+            "fontSize": 11
+          }
+        ],
+        "legend": [
+          {
+            "titleText": "#1E3A5F",
+            "color": { "solid": { "color": "#3A3A3A" } }
+          }
+        ]
+      }
+    },
+
+    "lineChart": {
+      "*": {
+        "dataLabels": [
+          {
+            "color": { "solid": { "color": "#3A3A3A" } },
+            "fontSize": 11
+          }
+        ],
+        "legend": [
+          {
+            "titleText": "#1E3A5F",
+            "color": { "solid": { "color": "#3A3A3A" } }
+          }
+        ]
+      }
+    }
+  }
+}
